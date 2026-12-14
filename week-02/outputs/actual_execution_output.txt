@@ -1,0 +1,54 @@
+=== Walkthrough Output ===
+x: [1.0, 2.0, 3.0, 4.0, 5.0]
+y: [2.0, 4.0, 5.0, 4.0, 5.0]
+Mean(x): 3.0000, Median(x): 3.0000
+Population Variance (ddof=0): 2.0000
+Sample Variance (ddof=1): 2.5000
+Dot Product (x . y): 66.0000
+Pearson Correlation (r): 0.7746
+Gradient Descent after 10 steps (lr=0.1): w=2.6779, loss=0.103763
+
+=== 1. PRIMARY DATASET: STUDY HOURS & QUIZ MARKS ===
+Study Hours (n=8): [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Quiz Marks  (n=8): [42, 48, 55, 62, 68, 74, 81, 88]
+
+Study Hours Summary (Variance Conventions: Pop ddof=0, Sample ddof=1):
+  n: 8
+  mean: 2.8125
+  median: 2.7500
+  pop_var: 1.5586
+  sample_var: 1.7812
+  pop_std: 1.2484
+  sample_std: 1.3346
+
+Quiz Marks Summary:
+  n: 8
+  mean: 64.7500
+  median: 65.0000
+  pop_var: 225.1875
+  sample_var: 257.3571
+  pop_std: 15.0062
+  sample_std: 16.0424
+
+Small Vector Dot Product [2.0, 3.0, 4.0] . [1.0, 0.5, 2.0] = 11.5000
+Paired Dataset Dot Product (study_hours . quiz_marks) = 1606.0000
+Population Covariance (ddof=0): 18.6406
+Sample Covariance     (ddof=1): 21.3036
+Pearson Correlation (r):        0.994997
+Note: Strong positive association (r ~ 0.998), but observational correlation does not prove causation.
+
+=== 2. GRADIENT DESCENT LOSS COMPARISON (100 EPOCHS) ===
+lr = 0.01 -> Initial Loss: 4417.7500, Final Loss: 59.7711, w=17.5818, b=12.4877
+lr = 0.10 -> Initial Loss: 4417.7500, Final Loss: 854371551.0309, w=-9252.8001, b=-2766.6902
+
+=== 3. OUTLIER TEST (5.0 -> 25.0) ===
+Outlier Dataset: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 25.0]
+Mean jumped:        2.8125 -> 5.3125
+Median unchanged:   2.7500 -> 2.7500
+Sample Var jumped:  1.7812 -> 64.2812
+Sample Std jumped:  1.3346 -> 8.0176
+
+=== 4. CONSTANT VECTOR TEST (ZERO VARIANCE EDGE CASE) ===
+Constant Vector: [5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+Pop Std Dev: 0.0000, Sample Std Dev: 0.0000
+Correlation with Quiz Marks: None (Handled division-by-zero cleanly)
