@@ -1,19 +1,16 @@
 # Week 02 – Practical Assignment: Study-time Statistics
 
 ## Overview
-This repository folder (`week-02/`) contains the complete implementation for **Week 02 – Mathematics & Statistics for Machine Learning: Study-time Statistics**, covering both the Sheet 3 walkthrough reproduction and the Sheet 5 independent mini-lab deliverable.
+This repository (`ml-math-statistics`) contains the complete implementation for **Week 02 – Mathematics & Statistics for Machine Learning: Study-time Statistics**, covering both the Sheet 3 walkthrough reproduction and the Sheet 5 independent mini-lab deliverable.
 
-## Folder Structure
+## Repository Structure
 ```text
-week-02/
+ml-math-statistics/
 ├── README.md
-├── walkthrough/
-│   └── walkthrough.py
-├── independent_task/
-│   └── study_time_stats.py
-└── outputs/
-    ├── actual_execution_output.txt
-    └── gradient_descent_loss_comparison.png
+├── actual_execution_output.txt
+├── gradient_descent_loss_comparison.png
+├── study_time_stats.py
+└── walkthrough.py
 ```
 
 ## Data Provenance & Statistical Conventions
